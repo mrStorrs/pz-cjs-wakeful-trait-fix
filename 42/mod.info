@@ -1,0 +1,6 @@
+name=CJS Wakeful Trait Fix
+id=cjsWakefulTraitFix
+description=Restores the vanilla Wakeful trait to character creation when another mod incorrectly hides it in single-player.
+poster=poster.png
+author=CJ Storrs
+versionMin=42.19.0
